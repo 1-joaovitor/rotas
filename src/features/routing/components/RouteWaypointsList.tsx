@@ -1,7 +1,6 @@
-import { useState } from 'react'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/shared/ui/card'
 import { Button } from '@/shared/ui/button'
-import { MapPin, ArrowUp, ArrowDown, GripVertical } from 'lucide-react'
+import { MapPin, ArrowUp, ArrowDown } from 'lucide-react'
 import type { Address } from '../types'
 import { cn } from '@/shared/lib/utils'
 
@@ -20,8 +19,6 @@ export function RouteWaypointsList({
     onReorder,
     editable = false,
 }: RouteWaypointsListProps) {
-    const [draggedIndex, setDraggedIndex] = useState<number | null>(null)
-
     const allPoints = [
         { address: origin, label: 'Origem', type: 'origin' as const },
         ...waypoints.map((wp, idx) => ({
@@ -99,8 +96,7 @@ export function RouteWaypointsList({
                                     'flex items-start gap-3 p-4 rounded-lg border-2 transition-all',
                                     isOrigin && 'bg-green-50 border-green-200',
                                     isDestination && 'bg-red-50 border-red-200',
-                                    isWaypoint && 'bg-amber-50 border-amber-200',
-                                    draggedIndex === index && 'opacity-50'
+                                    isWaypoint && 'bg-amber-50 border-amber-200'
                                 )}
                             >
                                 <div className={cn(

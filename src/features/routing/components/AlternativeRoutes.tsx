@@ -1,7 +1,7 @@
 import { useMemo } from 'react'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/shared/ui/card'
 import { Button } from '@/shared/ui/button'
-import { TrendingUp, Clock, Fuel, DollarSign, Check, AlertTriangle, Ship, Route as RouteIcon } from 'lucide-react'
+import { TrendingUp, Clock, Fuel, DollarSign, Check, AlertTriangle, Route as RouteIcon } from 'lucide-react'
 import { getVehiclePreset } from '../data/vehicle-presets'
 import type { Route, VehicleType } from '../types'
 import { cn } from '@/shared/lib/utils'
@@ -105,7 +105,7 @@ export function AlternativeRoutes({
                             },
                         }
 
-                        const colors = colorClasses[color]
+                        const colors = colorClasses[color as 'blue' | 'green' | 'purple']
 
                         return (
                             <div

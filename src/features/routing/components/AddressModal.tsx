@@ -40,17 +40,6 @@ export function AddressModal({ address, label, type, onClose }: AddressModalProp
         return parts.length > 0 ? parts.join(', ') : addr.formatted
     }
 
-    const getTypeColor = () => {
-        switch (type) {
-            case 'origin':
-                return 'text-green-600 bg-green-50 border-green-200'
-            case 'destination':
-                return 'text-red-600 bg-red-50 border-red-200'
-            case 'waypoint':
-                return 'text-amber-600 bg-amber-50 border-amber-200'
-        }
-    }
-
     const getTypeIconColor = () => {
         switch (type) {
             case 'origin':

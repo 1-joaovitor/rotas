@@ -2,7 +2,6 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/sha
 import { Button } from '@/shared/ui/button'
 import { Trash2, Clock, MapPin } from 'lucide-react'
 import { useRouteHistory } from '../hooks/useRouteHistory'
-import type { RouteHistoryItem } from '../services/route-history.service'
 import type { Route } from '../types'
 import { cn } from '@/shared/lib/utils'
 

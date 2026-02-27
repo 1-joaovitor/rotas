@@ -1,5 +1,6 @@
 import { useState, useCallback } from 'react'
-import { RouteForm, type RouteFormData } from './RouteForm'
+import { RouteForm } from './RouteForm'
+import type { RouteFormData } from '../schema'
 import { RouteSummary } from './RouteSummary'
 import { RouteMap } from './RouteMap'
 import { RouteHistory } from './RouteHistory'

@@ -33,13 +33,12 @@ export function useRealTimeTracking(
     const [isTracking, setIsTracking] = useState(false)
     const [error, setError] = useState<GeolocationPositionError | null>(null)
     const watchIdRef = useRef<number | null>(null)
-    const intervalRef = useRef<NodeJS.Timeout | null>(null)
+    const intervalRef = useRef<ReturnType<typeof setInterval> | null>(null)
 
     const {
         enableHighAccuracy = true,
         timeout = 10000,
         maximumAge = 0,
-        updateInterval = 1000,
     } = options
 
     const calculateDistanceFromRoute = useCallback(
